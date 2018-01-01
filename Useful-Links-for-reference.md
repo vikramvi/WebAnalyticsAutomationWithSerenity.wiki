@@ -16,3 +16,6 @@ https://webanalyticsfordevelopers.com/2016/03/01/what-to-test/
 https://github.com/joaolcorreia/WAUnit
 
 https://joaocorreia.io/blog/web-analytics-regression-testing.html
+
+Google group "Re: Testing Web Analytics with Selenium WebDriver"
+
